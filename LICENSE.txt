@@ -1,5 +1,5 @@
 Copyright 2026 The Bilbo Project Re-Distributors (https://github.com/ChewKeanHo/visuals-fonts-bilbo)
-Copyright 2011 The Bilbo Project Team (https://github.com/googlefonts/bilbo)
+Copyright 2011 The Bilbo Project Team (https://github.com/librefonts/bilbo)
 
 The above unified aliases have one or more actual entities listed separately
 from this document. They are located inside 'AUTHORS.txt' and 'CONTRIBUTORS.txt'

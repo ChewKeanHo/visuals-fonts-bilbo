@@ -3,7 +3,7 @@
 [![banner](/Pictures/banner_1200x630.svg)](#)
 
 Bilbo is a Latin (ID: `*Latn`) Handwriting font designed by
-[The Bilbo Project Team](https://github.com/googlefonts/bilbo). Its design is
+[The Bilbo Project Team](https://github.com/librefonts/bilbo). Its design is
 based on formalized fountain pen handwiriting exhibiting a classical handwritten
 text presentation.
 
